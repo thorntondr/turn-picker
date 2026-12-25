@@ -1,0 +1,513 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1,
+  maximum-scale=1, user-scalable=no">
+<title>Turn Picker</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<style>
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #101322;
+  color: white;
+  font-family: system-ui, sans-serif;
+  touch-action: none;
+}
+#arena {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(ellipse at center, #242c48, #101322 75%);
+}
+#hud {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  pointer-events: none;
+  z-index: 5;
+}
+#intro {
+  max-width: 420px;
+  padding: 24px;
+}
+h1 {
+  font-size: clamp(32px, 8vw, 64px);
+  letter-spacing: -0.06em;
+  margin: 0 0 12px;
+}
+p {
+  font-size: clamp(15px, 3.8vw, 21px);
+  color: #c3cbe2;
+  line-height: 1.5;
+  margin: 8px 0;
+}
+#status {
+  position: absolute;
+  top: max(16px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  background: #101322df;
+  border: 1px solid #ffffff30;
+  border-radius: 30px;
+  padding: 8px 18px;
+  font-weight: 600;
+  font-size: 14px;
+}
+#clock {
+  position: relative;
+  width: 112px;
+  height: 112px;
+  display: grid;
+  place-items: center;
+}
+#clock svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+#progress {
+  stroke-dasharray: 276.46;
+  stroke-dashoffset: 0;
+}
+#seconds {
+  font-size: 46px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+#message {
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 12px;
+  text-shadow: 0 2px 8px #000;
+}
+.finger {
+  position: absolute;
+  width: 76px;
+  height: 76px;
+  border: 3px solid var(--color);
+  border-radius: 50%;
+  background: var(--fill);
+  box-shadow: 0 0 22px var(--color);
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  z-index: 2;
+  transition: opacity 100ms, box-shadow 100ms;
+}
+.finger::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid #ffffffa0;
+  border-radius: 50%;
+}
+.finger span {
+  font-size: 22px;
+  font-weight: 800;
+  text-shadow: 0 1px 5px #0008;
+}
+.finger.highlight {
+  z-index: 3;
+  border-color: white;
+  box-shadow: 0 0 12px white, 0 0 40px var(--color),
+              0 0 65px var(--color);
+}
+.finger.winner {
+  z-index: 4;
+  width: 104px;
+  height: 104px;
+  border: 5px solid white;
+  box-shadow: 0 0 18px white, 0 0 45px var(--color);
+  animation: celebrate 700ms ease-in-out infinite alternate;
+}
+.finger.dim {
+  opacity: 0.25;
+}
+@keyframes celebrate {
+  from { transform: translate(-50%, -50%) scale(1); }
+  to { transform: translate(-50%, -50%) scale(1.16); }
+}
+#result {
+  position: absolute;
+  bottom: max(28px, env(safe-area-inset-bottom));
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  z-index: 10;
+  background: #101322ed;
+  padding: 16px 24px;
+  border: 1px solid #ffffff35;
+  border-radius: 22px;
+  width: max-content;
+  max-width: 90%;
+}
+#result h2 {
+  margin: 0 0 4px;
+  font-size: 28px;
+}
+button {
+  margin-top: 12px;
+  border: 0;
+  border-radius: 30px;
+  background: #fff;
+  color: #101322;
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 28px;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.45;
+}
+#confetti {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 6;
+}
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main id="arena">
+  <canvas id="confetti"></canvas>
+
+  <div id="hud">
+    <div id="status" hidden></div>
+    <section id="intro">
+      <h1>Turn Picker</h1>
+      <p>Every player place one finger anywhere on the screen.</p>
+      <p>Two or more players start the countdown.
+         Hold until a winner is chosen.</p>
+    </section>
+
+    <div id="clock" hidden>
+      <svg viewBox="0 0 100 100">
+        <circle cx="50" cy="50" r="44" fill="none"
+                stroke="#ffffff25" stroke-width="6"/>
+        <circle id="progress" cx="50" cy="50" r="44"
+                fill="none" stroke="#fff" stroke-width="6"
+                stroke-linecap="round"/>
+      </svg>
+      <span id="seconds">5</span>
+    </div>
+    <div id="message" hidden></div>
+  </div>
+
+  <section id="result" hidden>
+    <h2 id="winnerTitle"></h2>
+    <p id="resetHint"></p>
+    <button id="reset">Play again</button>
+  </section>
+</main>
+
+<script>
+const $ = id => document.getElementById(id);
+const arena = $("arena");
+const fingers = new Map();
+const DURATION = 5000;
+const SPIN_DURATION = 1500;
+
+let phase = "waiting";
+let deadline = 0;
+let spinStart = 0;
+let contestants = [];
+let winner = null;
+let highlighted = null;
+let nextHighlight = 0;
+let spinStep = 0;
+let frame = 0;
+let serial = 0;
+let particles = [];
+
+function randomInt(n) {
+  // Rejection sampling avoids modulo bias.
+  const limit = Math.floor(4294967296 / n) * n;
+  const buffer = new Uint32Array(1);
+  do {
+    crypto.getRandomValues(buffer);
+  } while (buffer[0] >= limit);
+  return buffer[0] % n;
+}
+
+function position(f, e) {
+  f.x = e.clientX;
+  f.y = e.clientY;
+  f.el.style.left = f.x + "px";
+  f.el.style.top = f.y + "px";
+}
+
+function addFinger(e) {
+  if (phase === "spinning" || phase === "finished") return;
+  if (fingers.has(e.pointerId)) return;
+
+  const hue = (serial * 137.508 + 190) % 360;
+  const el = document.createElement("div");
+  el.className = "finger";
+  el.style.setProperty("--color", `hsl(${hue} 95% 65%)`);
+  el.style.setProperty("--fill", `hsl(${hue} 75% 38% / .85)`);
+
+  const label = document.createElement("span");
+  label.textContent = ++serial;
+  el.appendChild(label);
+  arena.appendChild(el);
+
+  const f = {id: e.pointerId, number: serial, el, hue};
+  fingers.set(e.pointerId, f);
+  position(f, e);
+  arena.setPointerCapture(e.pointerId);
+  updateWaiting();
+}
+
+function removeFinger(id) {
+  const f = fingers.get(id);
+  if (!f) return;
+  fingers.delete(id);
+
+  if (phase === "spinning") {
+    // The eligible set is locked at the end of the countdown.
+    return;
+  }
+
+  if (phase === "finished" && f === winner) {
+    updateReset();
+    return;
+  }
+
+  f.el.remove();
+  if (phase === "finished") updateReset();
+  else updateWaiting();
+}
+
+function updateWaiting() {
+  const n = fingers.size;
+  $("intro").hidden = n !== 0;
+  $("status").hidden = n === 0;
+  $("status").textContent = `${n} active ${n === 1 ? "finger" : "fingers"}`;
+  $("clock").hidden = n < 2;
+  $("message").hidden = n === 0;
+
+  if (n < 2) {
+    phase = "waiting";
+    deadline = 0;
+    $("message").textContent = "Waiting for another finger…";
+  } else {
+    if (phase !== "countdown") {
+      phase = "countdown";
+      deadline = performance.now() + DURATION;
+    }
+    $("message").textContent = "Hold your fingers down!";
+  }
+}
+
+function beginSpin(now) {
+  if (fingers.size < 2) {
+    updateWaiting();
+    return;
+  }
+
+  phase = "spinning";
+  contestants = [...fingers.values()];
+  winner = contestants[randomInt(contestants.length)];
+  spinStart = now;
+  nextHighlight = now;
+  spinStep = 0;
+
+  $("clock").hidden = true;
+  $("message").textContent = "Picking a winner…";
+  $("status").textContent = `${contestants.length} players locked in`;
+}
+
+function setHighlight(f) {
+  if (highlighted) highlighted.el.classList.remove("highlight");
+  highlighted = f;
+  if (f) f.el.classList.add("highlight");
+}
+
+function finishSpin(now) {
+  phase = "finished";
+  setHighlight(null);
+
+  for (const f of contestants) {
+    f.el.classList.toggle("dim", f !== winner);
+    f.el.classList.toggle("winner", f === winner);
+  }
+
+  $("message").hidden = true;
+  $("status").textContent = "Selection complete";
+  $("winnerTitle").textContent = `Player ${winner.number} wins!`;
+  $("winnerTitle").style.color = `hsl(${winner.hue} 95% 70%)`;
+  $("result").hidden = false;
+  updateReset();
+  burst(winner, now);
+}
+
+function updateReset() {
+  const n = fingers.size;
+  $("reset").disabled = n > 0;
+  $("resetHint").textContent = n
+    ? "Lift all fingers to play again."
+    : "Ready for another round.";
+}
+
+function reset() {
+  if (fingers.size) return;
+  for (const f of contestants) f.el.remove();
+  contestants = [];
+  winner = null;
+  highlighted = null;
+  particles = [];
+  serial = 0;
+  phase = "waiting";
+  $("result").hidden = true;
+  updateWaiting();
+}
+
+arena.addEventListener("pointerdown", e => {
+  if (e.target.closest("button")) return;
+  e.preventDefault();
+  addFinger(e);
+}, {passive: false});
+
+arena.addEventListener("pointermove", e => {
+  const f = fingers.get(e.pointerId);
+  if (f) position(f, e);
+});
+
+for (const event of ["pointerup", "pointercancel", "lostpointercapture"]) {
+  arena.addEventListener(event, e => removeFinger(e.pointerId));
+}
+
+arena.addEventListener("contextmenu", e => e.preventDefault());
+$("reset").addEventListener("click", reset);
+
+// Clear interrupted touches if the browser loses focus.
+function clearTouches() {
+  fingers.clear();
+  if (phase === "finished") {
+    updateReset();
+  } else {
+    for (const f of contestants) f.el.remove();
+    for (const el of arena.querySelectorAll(".finger")) el.remove();
+    contestants = [];
+    winner = null;
+    highlighted = null;
+    phase = "waiting";
+    updateWaiting();
+  }
+}
+window.addEventListener("blur", clearTouches);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) clearTouches();
+});
+
+const canvas = $("confetti");
+const ctx = canvas.getContext("2d");
+
+function resize() {
+  const dpr = window.devicePixelRatio || 1;
+  canvas.width = Math.round(innerWidth * dpr);
+  canvas.height = Math.round(innerHeight * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+}
+window.addEventListener("resize", resize);
+resize();
+
+function burst(f, now) {
+  particles = Array.from({length: 130}, () => {
+    const angle = Math.random() * Math.PI * 2;
+    const speed = 100 + Math.random() * 430;
+    return {
+      x: f.x, y: f.y,
+      vx: Math.cos(angle) * speed,
+      vy: Math.sin(angle) * speed - 150,
+      hue: Math.random() * 360,
+      size: 4 + Math.random() * 7,
+      rotation: Math.random() * Math.PI,
+      born: now
+    };
+  });
+}
+
+let lastFrame = performance.now();
+
+function drawConfetti(now) {
+  const dt = Math.min((now - lastFrame) / 1000, 0.05);
+  lastFrame = now;
+  ctx.clearRect(0, 0, innerWidth, innerHeight);
+
+  particles = particles.filter(p => now - p.born < 2200);
+  for (const p of particles) {
+    p.x += p.vx * dt;
+    p.y += p.vy * dt;
+    p.vy += 420 * dt;
+    p.vx *= Math.pow(0.5, dt);
+    p.rotation += dt * 5;
+
+    ctx.save();
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rotation);
+    ctx.globalAlpha = Math.max(0, 1 - (now - p.born) / 2200);
+    ctx.fillStyle = `hsl(${p.hue} 95% 65%)`;
+    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.65);
+    ctx.restore();
+  }
+}
+
+function tick(now) {
+  if (phase === "countdown") {
+    const remaining = Math.max(0, deadline - now);
+    $("seconds").textContent = Math.ceil(remaining / 1000);
+    $("progress").style.strokeDashoffset =
+      276.46 * (1 - remaining / DURATION);
+
+    if (remaining <= 0) beginSpin(now);
+  }
+
+  if (phase === "spinning") {
+    const t = Math.min(1, (now - spinStart) / SPIN_DURATION);
+
+    if (t >= 1) {
+      finishSpin(now);
+    } else if (now >= nextHighlight) {
+      // Fast initial cycling, followed by a dramatic slowdown.
+      let index;
+      if (t > 0.82 && Math.random() < (t - 0.82) / 0.18) {
+        index = contestants.indexOf(winner);
+      } else {
+        index = spinStep++ % contestants.length;
+      }
+      setHighlight(contestants[index]);
+      nextHighlight = now + 45 + 380 * Math.pow(t, 3);
+    }
+  }
+
+  drawConfetti(now);
+  frame = requestAnimationFrame(tick);
+}
+
+updateWaiting();
+frame = requestAnimationFrame(tick);
+</script>
+</body>
+</html>

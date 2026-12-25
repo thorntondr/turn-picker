@@ -1,0 +1,21 @@
+{
+  "name": "Turn Picker",
+  "short_name": "Turn Picker",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101322",
+  "theme_color": "#101322",
+  "icons": [
+    {
+      "src": "./many-players-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./many-players-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

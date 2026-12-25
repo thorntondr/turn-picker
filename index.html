@@ -6,7 +6,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1,
   maximum-scale=1, user-scalable=no">
 <title>Turn Picker</title>
-<link rel="icon" type="image/png" href="many-players.ico">
+<meta name="theme-color" content="#101322">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/x-icon" href="./many-players.ico">
 <style>
 * {
   box-sizing: border-box;
@@ -508,6 +510,12 @@ function tick(now) {
 
 updateWaiting();
 frame = requestAnimationFrame(tick);
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("./sw.js").catch(error => {
+    console.error("Service worker registration failed:", error);
+  });
+}
 </script>
 </body>
 </html>
